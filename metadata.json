@@ -1,0 +1,6 @@
+{
+  "name": "PT Mahakila Bumi Energi",
+  "description": "Agen dan Distributor Resmi Solar Industri (HSD, Bio Solar B40, B50) melayani seluruh wilayah Kalimantan dengan informasi harga regional, berita industri, dan manajemen SEO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
